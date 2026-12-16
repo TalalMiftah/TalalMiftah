@@ -3,11 +3,11 @@
 <!-- ANIMATED HEADER — capsule-render waving, exact palette tokens -->
 <h3><code>tmiftah@github ~ $ whoami</code></h3>
 
-<table>
+<!-- <table>
 <tr>
 <td valign="top"><img src="./talal-ascii.svg" width="370" alt="Talal Miftah — ASCII portrait" /></td>
 </tr>
-</table>
+</table> -->
 
 <br>
 
@@ -15,21 +15,6 @@
 
 <img src="./contrib-heatmap.svg" width="860" alt="Talal's GitHub contribution graph — auto-refreshed daily" />
 </div>
-
----
-
-## `> EXPERIENCE_LOG`
-
-```
-[2024] ─── NexMobility ────────────────────── INTERN / Full-Stack Engineer
-           └── React · Django · REST APIs · System integrations
-
-[2022] ─── OCP Group ──────────────────────── INTERN / Software Developer
-           └── Internal tooling · Data pipelines · Python
-
-[ONGOING] ── 42 Network ───────────────────── STUDENT / Systems & Algorithms
-              └── C · Linux · VXLAN · Docker · K8s · Network emulation (GNS3)
-```
 
 ---
 
