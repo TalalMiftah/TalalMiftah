@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- ANIMATED HEADER — capsule-render waving, exact palette tokens -->
-<h3><code>tmiftah@github ~ $ whoami</code></h3>
-
 <!-- <table>
 <tr>
 <td valign="top"><img src="./talal-ascii.svg" width="370" alt="Talal Miftah — ASCII portrait" /></td>
