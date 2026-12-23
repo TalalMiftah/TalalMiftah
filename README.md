@@ -14,13 +14,8 @@
 </div>
 
 ---
-
-## `> CONNECT`
-
 <div align="center">
 
 [![PORTFOLIO](https://img.shields.io/badge/🌐_PORTFOLIO-tmiftah.vercel.app-80ee63?style=for-the-badge&labelColor=202526)](https://tmiftah.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-TalalMiftah-0077B5?style=for-the-badge&labelColor=202526&logo=linkedin&logoColor=0077B5)](https://linkedin.com/in/tmiftah)
-[![Upwork](https://img.shields.io/badge/Upwork-HIRE_ME-6fda44?style=for-the-badge&labelColor=202526&logo=upwork&logoColor=6fda44)](https://www.upwork.com/freelancers/~tmiftah)
 
 </div>
